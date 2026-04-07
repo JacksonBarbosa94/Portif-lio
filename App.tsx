@@ -1,20 +1,22 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import React, { useState } from 'react';
+
+import { mainScreen } from './src/screens/mainScreen';
+import { skillScreen } from './src/screens/skillScreen';
+
+const MainScreen = mainScreen;
+const SkillScreen = skillScreen;
 
 export default function App() {
+  const [currentScreen, setCurrentScreen] = useState<'Main' | 'Skills'>('Main');
+
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    currentScreen === 'Main' ? (
+      <MainScreen onNavigateToSkills={() => setCurrentScreen('Skills')} />
+    ) : (
+      <SkillScreen onGoBack={() => setCurrentScreen('Main')} />
+    )
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+
+

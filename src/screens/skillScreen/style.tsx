@@ -1,0 +1,85 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+	container: {
+		flexGrow: 1,
+		backgroundColor: '#f5f0f0',
+		alignItems: 'center',
+		justifyContent: 'flex-start',
+		paddingTop: 80,
+		paddingHorizontal: 24,
+		paddingBottom: 32,
+	},
+	image: {
+		width: 150,
+		height: 150,
+		borderRadius: 80,
+		marginBottom: 20,
+	},
+	title: {
+		fontSize: 28,
+		fontWeight: '700',
+		marginBottom: 12,
+	},
+	description: {
+		fontSize: 16,
+		textAlign: 'center',
+		lineHeight: 22,
+		marginBottom: 20,
+	},
+	skillsGrid: {
+		width: '100%',
+		flexDirection: 'row',
+		flexWrap: 'wrap',
+		justifyContent: 'space-between',
+	},
+	skillCard: {
+		width: '48%',
+		backgroundColor: '#fff',
+		borderRadius: 16,
+		paddingVertical: 18,
+		paddingHorizontal: 14,
+		alignItems: 'center',
+		marginBottom: 14,
+		shadowColor: '#000',
+		shadowOpacity: 0.08,
+		shadowRadius: 8,
+		shadowOffset: { width: 0, height: 4 },
+		elevation: 3,
+	},
+	skillBadge: {
+		width: 56,
+		height: 56,
+		borderRadius: 28,
+		alignItems: 'center',
+		justifyContent: 'center',
+		marginBottom: 12,
+	},
+	skillBadgeText: {
+		color: '#fff',
+		fontSize: 18,
+		fontWeight: '700',
+	},
+	skillName: {
+		fontSize: 16,
+		fontWeight: '700',
+		textAlign: 'center',
+	},
+	skillLabel: {
+		fontSize: 13,
+		color: '#666',
+		marginTop: 4,
+	},
+	navButton: {
+		marginTop: 24,
+		paddingHorizontal: 16,
+		paddingVertical: 10,
+		borderRadius: 8,
+		backgroundColor: '#111',
+	},
+	navButtonText: {
+		color: '#fff',
+		fontSize: 16,
+		fontWeight: '600',
+	},
+});
